@@ -1,0 +1,227 @@
+/*
+  Author: Sayeed Bin Ataur Rahman Aditta Portfolio
+  Description: Shared stylesheet for the academic portfolio website.
+  This file defines base typography, layout utilities, responsive breakpoints
+  and a dark‑mode friendly colour palette. The theme is minimalist but
+  considered—focusing on legibility, generous whitespace and subtle accents.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* CSS reset to provide a consistent baseline across browsers */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Light mode variables */
+:root {
+  --bg: #ffffff;
+  --text: #1f2937;
+  --accent: #2563eb;
+  --nav-bg: #ffffff;
+  --nav-text: #1f2937;
+  --footer-bg: #f9fafb;
+  --footer-text: #6b7280;
+  --card-bg: #f3f4f6;
+  --card-border: #e5e7eb;
+}
+
+/* Dark mode variables override */
+body.dark {
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --accent: #60a5fa;
+  --nav-bg: #1e293b;
+  --nav-text: #e2e8f0;
+  --footer-bg: #1e293b;
+  --footer-text: #9ca3af;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+}
+
+/* Global elements */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 0.5rem;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+p { margin-bottom: 1rem; }
+
+/* Navigation bar */
+.navbar {
+  width: 100%;
+  background-color: var(--nav-bg);
+  color: var(--nav-text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar nav a {
+  color: var(--nav-text);
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.navbar nav a:hover,
+.navbar nav a:focus {
+  background-color: var(--card-border);
+}
+
+.toggle-switch {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.toggle-switch svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+
+/* Layout helpers */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  flex: 1;
+}
+
+.hero {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  display: inline-block;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn.primary {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Cards for publications, talks, etc. */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.card .meta {
+  font-size: 0.875rem;
+  color: var(--footer-text);
+  margin-bottom: 0.75rem;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+/* Footer */
+footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.875rem;
+}
+
+footer a {
+  color: var(--accent);
+}
+
+/* Responsive adjustments */
+@media (min-width: 640px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+}

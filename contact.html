@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact – Sayeed Bin Ataur Rahman Aditta</title>
+    <meta name="description" content="Contact details and form for reaching out to Sayeed Bin Ataur Rahman Aditta." />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="navbar" role="navigation" aria-label="Primary">
+      <div class="logo"><a href="index.html">Sayeed B. A. Rahman</a></div>
+      <nav>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="volunteering.html">Service</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="dark-toggle" class="toggle-switch" aria-label="Toggle dark mode">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a1 1 0 0 1 1 1v1a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm5.657 3.343a1 1 0 0 1 1.414 0l.707.707a1 1 0 1 1-1.414 1.414l-.707-.707a1 1 0 0 1 0-1.414zM21 11a1 1 0 0 1 0 2h-1a1 1 0 1 1 0-2h1zm-2.929 7.071a1 1 0 0 1 0 1.414l-.707.707a1 1 0 0 1-1.414-1.414l.707-.707a1 1 0 0 1 1.414 0zM13 21a1 1 0 0 1-2 0v-1a1 1 0 0 1 2 0v1zm-7.071-2.929a1 1 0 0 1-1.414 0l-.707-.707a1 1 0 0 1 1.414-1.414l.707.707a1 1 0 0 1 0 1.414zM4 13a1 1 0 1 1 0-2H3a1 1 0 0 1 0 2h1zm2.343-7.657a1 1 0 0 1 0 1.414l-.707.707A1 1 0 1 1 4.222 6.05l.707-.707a1 1 0 0 1 1.414 0z"/><circle cx="12" cy="12" r="5"/></svg>
+      </button>
+    </header>
+    <main class="container">
+      <h1>Contact</h1>
+      <p>You are welcome to reach out regarding research collaborations, conference invitations or general enquiries. I aim to respond promptly to all legitimate messages.</p>
+      <div class="card">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> <a href="mailto:sayeedaditta@gmail.com">sayeedaditta@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+8801966216371">(+880) 1966 216 371</a></p>
+        <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+        <p><strong>Website:</strong> <a href="https://sites.google.com/view/sayeedbinataurrahmanaditta" target="_blank" rel="noopener">Personal site</a></p>
+      </div>
+      <div class="card">
+        <h3>Send a Message</h3>
+        <form action="mailto:sayeedaditta@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Name</label><br />
+          <input type="text" id="name" name="name" required style="width:100%;padding:0.5rem;margin:0.25rem 0;border:1px solid var(--card-border);border-radius:0.25rem;background-color:var(--card-bg);color:var(--text);" /><br />
+          <label for="email">Email</label><br />
+          <input type="email" id="email" name="email" required style="width:100%;padding:0.5rem;margin:0.25rem 0;border:1px solid var(--card-border);border-radius:0.25rem;background-color:var(--card-bg);color:var(--text);" /><br />
+          <label for="message">Message</label><br />
+          <textarea id="message" name="message" rows="5" required style="width:100%;padding:0.5rem;margin:0.25rem 0;border:1px solid var(--card-border);border-radius:0.25rem;background-color:var(--card-bg);color:var(--text);"></textarea><br />
+          <button type="submit" class="btn primary">Send</button>
+        </form>
+        <p style="font-size:0.75rem;color:var(--footer-text);margin-top:0.5rem;">Submitting will open your email client.</p>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2026 Sayeed Bin Ataur Rahman Aditta. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
